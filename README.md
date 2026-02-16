@@ -36,7 +36,6 @@ Console program written in C99 that simulates a browser with multiple tabs and i
 - `src/main.c` — file I/O and the command dispatch loop.
 - `src/structs.c` — implementations for the circular doubly linked list, stack helpers, and browser creation/destruction.
 - `src/commands.c` — command implementations (`NEW_TAB`, `CLOSE`, `OPEN`, `NEXT`, `PREV`, `PAGE`, `BACKWARD`, `FORWARD`, `PRINT`, `PRINT_HISTORY`).
-- `enunt-t1.pdf` — assignment statement.
 - `tema1.out` — output file created by the program (overwritten on each run).
 
 ## Input file (`tema1.in`)
